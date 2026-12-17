@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Grading System</title>
+    <style>
+        body { font-family: Arial, sans-serif; text-align: center; padding: 20px; }
+        input, button { padding: 10px; margin: 8px; width: 250px; }
+        button { background-color: #1b3260; color: white; border: none; cursor: pointer; }
+        #result { margin-top: 15px; line-height: 1.8; }
+    </style>
+</head>
+<body>
+
+    <h1>Student Grading System</h1>
+
+    <input type="text" id="name" placeholder="Enter student name"><br>
+    <input type="number" id="marks" placeholder="Enter marks (0-100)" min="0" max="100"><br>
+    <button onclick="calculateGrade()">Calculate Grade</button>
+
+    <div id="result"></div>
+
+    <script>
+        function calculateGrade() {
+            let name = document.getElementById("name").value.trim();
+            let input = document.getElementById("marks").value;
+            let marks = Number(input);
+            let result = document.getElementById("result");
+            let grade;
+
+            result.style.color = "red";
+
+            if (name === "") {
+                result.textContent = "Please enter the student's name.";
+                return;
+            }
+
+            if (input === "" || marks < 0 || marks > 100) {
+                result.textContent = "Invalid marks! Enter a value between 0 and 100.";
+                return;
+            }
+
+            if (marks >= 90) {
+                grade = "A+";
+            } else if (marks >= 80) {
+                grade = "A";
+            } else if (marks >= 70) {
+                grade = "B";
+            } else if (marks >= 60) {
+                grade = "C";
+            } else if (marks >= 40) {
+                grade = "D";
+            } else {
+                grade = "Fail";
+            }
+
+            result.style.color = "darkgreen";
+            result.innerText = "Name: " + name + "\nMarks: " + marks + "\nGrade: " + grade;
+        }
+    </script>
+
+</body>
+</html>

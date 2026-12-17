@@ -1,0 +1,95 @@
+* { margin: 0; padding: 0; box-sizing: border-box; }
+
+html { scroll-behavior: smooth; }
+
+body { font-family: Arial, sans-serif; color: #333; line-height: 1.6; }
+
+nav, .row {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+}
+
+nav { background-color: #1b3260; padding: 15px; }
+
+nav a, footer a {
+    color: white;
+    text-decoration: none;
+    margin: 0 8px;
+}
+
+nav a:hover, footer a:hover { color: #ffd166; }
+
+header {
+    text-align: center;
+    padding: 90px 20px;
+    color: white;
+    background: linear-gradient(135deg, #1b3260, #4290b8);
+}
+
+h1, h2 { font-family: Georgia, serif; }
+
+header h1 { font-size: 48px; }
+
+header p { font-style: italic; margin-bottom: 25px; }
+
+section { padding: 50px 20px; text-align: center; }
+
+section:nth-of-type(even) { background-color: #f2f5f9; }
+
+h2 { color: #1b3260; margin-bottom: 25px; }
+
+.card {
+    flex: 1;
+    min-width: 250px;
+    max-width: 350px;
+    padding: 20px;
+    background-color: white;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    transition: 0.3s;
+}
+
+.project img { width: 100%; }
+
+.project:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 8px 18px rgba(0, 0, 0, 0.2);
+}
+
+.btn {
+    display: inline-block;
+    padding: 12px 25px;
+    border: 2px solid #ffd166;
+    border-radius: 5px;
+    background-color: #ffd166;
+    color: #1b3260;
+    font-weight: bold;
+    text-decoration: none;
+    cursor: pointer;
+}
+
+.btn:hover { background-color: #1b3260; color: white; }
+
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    max-width: 500px;
+    margin: auto;
+}
+
+input, textarea {
+    padding: 12px;
+    border: 1px solid #aaa;
+    border-radius: 5px;
+    font-family: inherit;
+}
+
+footer {
+    text-align: center;
+    padding: 20px;
+    background-color: #1b3260;
+    color: white;
+}
